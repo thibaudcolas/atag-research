@@ -58,6 +58,9 @@
 [ATAG#45]: https://github.com/w3c-cg/atag/discussions/45 "1.1 User Types in ucr: further clarification of creator and maintainer roles"
 [ATAG#46]: https://github.com/w3c-cg/atag/issues/46 "1.1 User Types: further clarification of creator and maintainer roles"
 [ATAG#47]: https://github.com/w3c-cg/atag/issues/47 "3.2.1 Automatically generated content needs author review and must not overwrite existing accessibility features"
+[ATAG#48]: https://github.com/w3c-cg/atag/issues/48 "Platform settings - UCR 3.1.3"
+[ATAG#49]: https://github.com/w3c-cg/atag/issues/49 "Clearer tool vs. output distinction - UCR 3.1.6"
+[ATAG#50]: https://github.com/w3c-cg/atag/issues/50 "Unclear sub-point - UCR 3.1.4"
 
 <!-- END upstream references -->
 

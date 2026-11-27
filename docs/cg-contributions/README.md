@@ -9,6 +9,7 @@ The group's own documents are described in [ATAG CG](../knowledge-base/atag-cg/R
 ## Pages
 
 - [Decisions and open questions](open-questions.md): what the group has settled, what it has not, and which deliverables have no owner.
+- [UCR feedback](ucr-feedback.md): comments this workspace has filed on the Use Cases and Requirements draft, and what each one asks for.
 - [WCAG 3 provisions review](wcag3-provisions-review/wcag-3-provisions-review.md): the group's classification exercise, its proposed relationship values, and the open questions.
 - [WCAG 3 provisions relevance](wcag3-provisions-review/wcag-3-provisions-relevance.md): every provision in the draft, in guideline order, for that review.
 - [Contribution ideas](contribution-ideas/README.md): research this workspace could contribute.

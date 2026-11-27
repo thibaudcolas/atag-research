@@ -227,6 +227,7 @@ nav:
   - CG contributions:
       - cg-contributions/README.md
       - Decisions and open questions: cg-contributions/open-questions.md
+      - UCR feedback: cg-contributions/ucr-feedback.md
       - WCAG 3 provisions review: cg-contributions/wcag3-provisions-review/wcag-3-provisions-review.md
       - WCAG 3 provisions relevance: cg-contributions/wcag3-provisions-review/wcag-3-provisions-relevance.md
       - Contribution ideas:

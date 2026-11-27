@@ -23,6 +23,8 @@ Since 26 November 2026, comments on the draft's authoring tool requirements have
 - 1.1 User Types: creators and maintainers are also consumers of another authoring tool, so the three roles overlap across chains of tools ([ATAG#46], with the same point raised as a discussion in [ATAG#45]).
 - 3.2.1 Automatically generated content: review before publication, disclosure of what was generated, protection of author-provided features, and reversibility, also for the automatic fixes allowed by 3.3.3 ([ATAG#47]).
 
+This workspace filed three further comments on 3.1.3, 3.1.4, and 3.1.6 on 27 November 2026, listed in [UCR feedback](../../cg-contributions/ucr-feedback.md).
+
 ## What the draft does not cover
 
 Checked against the published draft on 13 November 2026:
