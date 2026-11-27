@@ -51,6 +51,13 @@
 [ATAG#38]: https://github.com/w3c-cg/atag/discussions/38 'What do the "Relationship to ATAG" values mean in the WCAG 3 Provisions spreadsheet exercise?'
 [ATAG#39]: https://github.com/w3c-cg/atag/pull/39 "Add november 13 minutes to index"
 [ATAG#40]: https://github.com/w3c-cg/atag/issues/40 "Address financial cost of accessibility in authoring tools"
+[ATAG#41]: https://github.com/w3c-cg/atag/discussions/41 "Benchmarking opportunities"
+[ATAG#42]: https://github.com/w3c-cg/atag/discussions/42 "Afterthought of 20 nov cg meeting"
+[ATAG#43]: https://github.com/w3c-cg/atag/pull/43 "Minutes of 20th November"
+[ATAG#44]: https://github.com/w3c-cg/atag/pull/44 "Add issue template for commenting the UCR"
+[ATAG#45]: https://github.com/w3c-cg/atag/discussions/45 "1.1 User Types in ucr: further clarification of creator and maintainer roles"
+[ATAG#46]: https://github.com/w3c-cg/atag/issues/46 "1.1 User Types: further clarification of creator and maintainer roles"
+[ATAG#47]: https://github.com/w3c-cg/atag/issues/47 "3.2.1 Automatically generated content needs author review and must not overwrite existing accessibility features"
 
 <!-- END upstream references -->
 

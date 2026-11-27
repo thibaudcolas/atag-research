@@ -35,3 +35,19 @@ The exercise covers the ATAG relationship to content requirements only, equivale
 - **Conformance testing is out of scope for now.** Identifying ATAG as a WCAG method should not widen WCAG testing, but could open the door to an ATAG conformance evaluation (Charles Hall, Miriam Fukushima).
 
 The group also wants ATAG to be named in WCAG 3 where relevant, because vendors and authors look to WCAG rather than ATAG, and authoring tools shape conformance from the start. See [ATAG CG](../../knowledge-base/atag-cg/README.md#status) for where this fits among CG work items.
+
+## Second pass
+
+The group worked through the provisions together on 20 November 2026, recording a first instinct for each before refining, with the rest of the sheet to follow in later meetings ([ATAG#43], draft minutes). The discussion sharpened the classification:
+
+- **Assertions excluded.** WCAG 3 assertions are not provisions and are not required to conform; the spreadsheet marks them in its own column, and Charles Hall suggested skipping those rows.
+- **Part A and Part B column.** The chair agreed to add a column recording whether a relationship concerns the accessibility of the authoring tool itself or of the content it produces (Jutta Treviranus), because the same provision can relate differently on each side.
+- **Methods are informative.** A WCAG 3 method is "detailed information, either technology-specific or technology-agnostic, on ways to meet the requirement as well as tests and scoring information" (Rémi Bétin, quoting the [WCAG 3 Explainer](https://www.w3.org/TR/wcag-3.0-explainer/#dfn-methods)). That makes "method in WCAG" overlap with "informative content in WCAG" rather than being a distinct degree of relationship.
+- **Method or provision, not both?** Evelyn Wightman's captions example — the tool needs a mechanism to add and edit captions, which is both a method for the WCAG provision and a requirement on the tool — left open whether every method also implies an ATAG provision (Lisa Liskovoi could not find a counterexample).
+- **Prioritization or yes/no.** Mitchell Evan read the exercise as ranking where to spend effort, since every non-assertion provision relates to ATAG in principle. Charles Hall and the chair kept the yes/no framing, separating what a tool could do from what it is typically used for.
+
+The chair framed the point of the exercise as making WCAG know when to reference ATAG rather than restating WCAG in ATAG, and raised an unanswered adoption question: whether a tool developer starts at ATAG and stays there, or moves between ATAG and WCAG.
+
+## AGWG thread on incorporating ATAG
+
+After its [10 November 2026 meeting](https://www.w3.org/2026/11/10-ag-minutes.html), AGWG opened [Incorporating ATAG](https://github.com/w3c/wcag3/discussions/970) to collect alternatives to a proposed "authoring tool badge" in WCAG 3. The stated constraints match this review: ATAG and WCAG should work together without duplicating work, TPAC suggested ATAG content acting as methods within WCAG with both specifications pointing to one repository, and WCAG should address user-generated content in some form. The thread is open, with no alternative chosen.

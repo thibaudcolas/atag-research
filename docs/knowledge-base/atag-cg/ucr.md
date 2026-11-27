@@ -16,6 +16,13 @@ The group's main deliverable is a [Use Cases and Requirements](https://w3c-cg.gi
 
 The functions run from rich text, audio, video, image, diagram, voice, programming, and VR/XR/3D CAD editing interfaces, through collaborative editing, version control, annotations, and templates, to generative AI or LLM interfaces, previews, and translation. The list is not wired to the rest of the document: eight of the 15 functions (diagram, voice, collaborative editing, version control, annotations, templates, generative AI or LLM interfaces, previews) never reappear in a use case or requirement, and rich text and translation appear only in requirements.
 
+## Feedback
+
+Since 26 November 2026, comments on the draft's authoring tool requirements have a GitHub issue template, "Comment the UCR (Authoring tool accessibility)" ([ATAG#44]), which asks whether a sub-point should be added, updated, or removed. It covers the tools themselves, not the content requirements. Issues filed with it are open commentary rather than changes to the draft:
+
+- 1.1 User Types: creators and maintainers are also consumers of another authoring tool, so the three roles overlap across chains of tools ([ATAG#46], with the same point raised as a discussion in [ATAG#45]).
+- 3.2.1 Automatically generated content: review before publication, disclosure of what was generated, protection of author-provided features, and reversibility, also for the automatic fixes allowed by 3.3.3 ([ATAG#47]).
+
 ## What the draft does not cover
 
 Checked against the published draft on 13 November 2026:
