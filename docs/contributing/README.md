@@ -30,18 +30,22 @@ Initialization installs Python and pnpm dependencies and downloads the pinned Va
 
 #### Upstream sources
 
-Research depends on the current state of the upstream [w3c-cg/atag](https://github.com/w3c-cg/atag) and [w3c/wcag3](https://github.com/w3c/wcag3) repositories, their issues, pull requests, discussions, and wikis, and the [We4Authors](https://github.com/mgifford/We4Authors) site source. `just sync-upstream` mirrors them read-only into the git-ignored `local/upstream/` directory, which research notes read from:
+Research depends on the current state of the upstream [w3c-cg/atag](https://github.com/w3c-cg/atag) and [w3c/wcag3](https://github.com/w3c/wcag3) repositories, their issues, pull requests, discussions, and wikis, the [We4Authors](https://github.com/mgifford/We4Authors) site source, and the [ARRM](https://github.com/w3c/wai-arrm) site source and issues. `just sync-upstream` mirrors them read-only into the git-ignored `local/upstream/` directory, which research notes read from:
 
-| Path                                        | Contents                                               |
-| ------------------------------------------- | ------------------------------------------------------ |
-| `local/upstream/atag/`                      | ATAG code and minutes, checked out on upstream `main`  |
-| `local/upstream/gh-md/w3c-cg/atag/`         | ATAG issues, pull requests, and discussions            |
-| `local/upstream/atag-wiki/`                 | ATAG wiki pages                                        |
-| `local/upstream/wcag3/`                     | WCAG 3 code and drafts, checked out on upstream `main` |
-| `local/upstream/gh-md/w3c/wcag3/`           | WCAG 3 issues, pull requests, and discussions          |
-| `local/upstream/wcag3-wiki/`                | WCAG 3 wiki pages                                      |
-| `local/upstream/we4authors/`                | We4Authors site source, checked out on upstream `main` |
-| `local/upstream/gh-md/mgifford/We4Authors/` | We4Authors issues and pull requests, if any            |
+| Path                                        | Contents                                                                    |
+| ------------------------------------------- | --------------------------------------------------------------------------- |
+| `local/upstream/atag/`                      | ATAG code and minutes, checked out on upstream `main`                       |
+| `local/upstream/gh-md/w3c-cg/atag/`         | ATAG issues, pull requests, and discussions                                 |
+| `local/upstream/atag-wiki/`                 | ATAG wiki pages                                                             |
+| `local/upstream/wcag3/`                     | WCAG 3 code and drafts, checked out on upstream `main`                      |
+| `local/upstream/gh-md/w3c/wcag3/`           | WCAG 3 issues, pull requests, and discussions                               |
+| `local/upstream/wcag3-wiki/`                | WCAG 3 wiki pages                                                           |
+| `local/upstream/we4authors/`                | We4Authors site source, checked out on upstream `main`                      |
+| `local/upstream/gh-md/mgifford/We4Authors/` | We4Authors issues and pull requests, if any                                 |
+| `local/upstream/arrm/`                      | ARRM site source, checked out on upstream `draft`; published `main` fetched |
+| `local/upstream/gh-md/w3c/wai-arrm/`        | ARRM issues and pull requests                                               |
+
+ARRM differs from the other sources: its default branch is `draft`, the work in progress, and its `main` branch is what W3C publishes at <https://www.w3.org/WAI/planning/arrm/>. The checkout holds `draft`, and `origin/main` holds the published version, so `git -C local/upstream/arrm diff origin/main` shows what changed since the last publication.
 
 Install the tools the sync uses beyond `git`, which is already required:
 
@@ -65,7 +69,7 @@ Run `just sync-upstream` after installing, and whenever you need current upstrea
 - `just build-docs`: Build the documentation.
 - `just test`: Test agent skill publishing and documentation rendering.
 - `just docs`: Build the documentation and serve it locally.
-- `just sync-upstream`: Sync both upstream repositories, their issues, pull requests, discussions, and wikis into `local/upstream/`, then regenerate the upstream reference links. Pass `--references-only` to regenerate the links offline. See [Upstream sources](#upstream-sources).
+- `just sync-upstream`: Sync every upstream repository, their issues, pull requests, discussions, and wikis into `local/upstream/`, then regenerate the upstream reference links. Pass `--references-only` to regenerate the links offline. See [Upstream sources](#upstream-sources).
 
 ## Coding style & conventions
 
