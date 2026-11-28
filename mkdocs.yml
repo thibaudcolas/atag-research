@@ -224,6 +224,7 @@ nav:
           - ATAG 2.0 review findings: knowledge-base/atag-cg/atag-2-review.md
       - WCAG: knowledge-base/wcag.md
       - Authoring tools: knowledge-base/authoring-tools.md
+      - Glossary: knowledge-base/glossary.md
   - CG contributions:
       - cg-contributions/README.md
       - Decisions and open questions: cg-contributions/open-questions.md

@@ -30,7 +30,7 @@ Part A findings are in the [group wiki](https://github.com/w3c-cg/atag/wiki/Revi
 
 ## Definitions
 
-Terms the review found out of date: **content** (finished versus in progress, computer- versus human-generated), **author**, **authoring tool**, **authoring session**, **automatic**, **generate**, **prompting**, **developer control**, **preferences** and **requirements**, and **display** or **render** rather than present. The group kept a "things to define" list for these ([21 August 2026](https://w3c-cg.github.io/atag/minutes/minutes_Aug21_2026)). The replacement for "prompting" remains open ([4 September 2026](https://w3c-cg.github.io/atag/minutes/minutes_Sep04_2026)), as does defining roles versus actions ([14 August 2026](https://w3c-cg.github.io/atag/minutes/minutes_Aug14_2026)).
+Terms the review found out of date: **content** (finished versus in progress, computer- versus human-generated), **author**, **authoring tool**, **authoring session**, **automatic**, **generate**, **prompting**, **developer control**, **preferences** and **requirements**, and **display** or **render** rather than present. The group kept a "things to define" list for these ([21 August 2026](https://w3c-cg.github.io/atag/minutes/minutes_Aug21_2026)). Current wording for three of them, and the status of the rest, is in the [glossary](../glossary.md#terms-still-to-define). The replacement for "prompting" remains open ([4 September 2026](https://w3c-cg.github.io/atag/minutes/minutes_Sep04_2026)), as does defining roles versus actions ([14 August 2026](https://w3c-cg.github.io/atag/minutes/minutes_Aug14_2026)).
 
 ## What the review left open
 

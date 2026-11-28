@@ -7,5 +7,6 @@ General-purpose information relevant for a wide range of tasks in this workspace
 - [ATAG CG](atag-cg/README.md): resources from the ATAG Community Group.
 - [WCAG](wcag.md): the Web Content Accessibility Guidelines, including WCAG 3.0 and its working group.
 - [Authoring tools](authoring-tools.md): list of authoring tools discussed by the ATAG Community Group so far.
+- [Glossary](glossary.md): terms whose meaning differs between ATAG 2.0, WCAG 3, and the group's own usage.
 
 Research the workspace contributes to the group's deliverables lives in [CG contributions](../cg-contributions/README.md).

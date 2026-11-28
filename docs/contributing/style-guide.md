@@ -119,7 +119,7 @@ Keep links descriptive, retain a logical reading order, and use text rather than
 
 ## Abbreviations
 
-Shared definitions live in `contributing/abbreviations.md` and use Python-Markdown's `*[NAME]: Expansion` syntax. For example, PSF and WG have definitions in the template. Define unfamiliar terms in the prose on first use as well.
+Shared abbreviation expansions live in `contributing/abbreviations.md` and use Python-Markdown's `*[NAME]: Expansion` syntax. For example, PSF and WG have definitions in the template. Define unfamiliar terms in the prose on first use as well. Term definitions, which need provenance and a source citation, belong in the [glossary](../knowledge-base/glossary.md) instead.
 
 The definitions file is excluded from page generation and from Prettier, which otherwise rewrites the abbreviation markers. Keep the leading asterisk when editing it.
 
