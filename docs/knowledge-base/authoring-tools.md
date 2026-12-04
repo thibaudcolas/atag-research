@@ -81,7 +81,7 @@ See more examples in the list of tools below.
 - Code & AI agents is level with Office & documents on mentions: the 2026-11-13 discussion of code editors added 5.
 - Markup & text comes almost entirely from one long discussion of Markdown.
 
-Sources: 27 meeting minutes, from 21 November 2025 to 13 November 2026 (the repository's `minutes/` folder has 22 of them), the charter, the Use Cases and Requirements (UCR) draft, and GitHub discussions [ATAG#7], [ATAG#12] and [ATAG#15].
+Sources: 27 meeting minutes, from 21 November 2025 to 13 November 2026 (the repository's `minutes/` folder holds 24 files, including the 20 and 27 November 2026 meetings that fall outside this count), the charter, the Use Cases and Requirements (UCR) draft, and GitHub discussions [ATAG#7], [ATAG#12] and [ATAG#15].
 
 - **Meetings**: number of meetings (out of 27) where the tool came up as an example. Meetings after 13 November 2026 are not counted.
 - **Mentions**: approximate count of mentions in the minutes. Zoom transcripts are noisy.

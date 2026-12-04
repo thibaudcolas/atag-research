@@ -62,6 +62,8 @@
 [ATAG#48]: https://github.com/w3c-cg/atag/issues/48 "Platform settings - UCR 3.1.3"
 [ATAG#49]: https://github.com/w3c-cg/atag/issues/49 "Clearer tool vs. output distinction - UCR 3.1.6"
 [ATAG#50]: https://github.com/w3c-cg/atag/issues/50 "Unclear sub-point - UCR 3.1.4"
+[ATAG#51]: https://github.com/w3c-cg/atag/discussions/51 "Consumer use cases with AI agents"
+[ATAG#52]: https://github.com/w3c-cg/atag/pull/52 "Add WebVTT support to transcript utilities"
 
 <!-- ARRM: w3c/wai-arrm -->
 [ARRM]: https://www.w3.org/WAI/planning/arrm/ "ARRM"

@@ -2,7 +2,7 @@
 
 Comments this workspace has filed on the [Use cases and requirements draft](../knowledge-base/atag-cg/ucr.md), using the group's [issue template][ATAG#44]. The template covers the authoring tool requirements only, not the requirements for the content a tool produces, so each comment is open commentary rather than a change to the draft.
 
-All three were filed on 27 November 2026 and had no reply as of that date.
+All three were filed on 27 November 2026. As of 4 December 2026 none has a reply, and all three issues remain open.
 
 | Issue     | Sub-point                                                                 | Proposal                                                                                                                                                                                                                                                                                                    |
 | --------- | ------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

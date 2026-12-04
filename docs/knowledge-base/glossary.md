@@ -20,7 +20,7 @@ Its four notes count a collection of applications as one tool, cover collaborati
 
 > person or persons responsible for the content presented, including word choice, formatting, images, video, audio, and other elements
 
-ATAG defines authors by the tool, WCAG 3 by responsibility for the result, so "content author" is the narrower role. The group's creator, maintainer, and consumer roles are not synonyms: they split ATAG authors by creation and modification, a mapping the group has not stated ([Decisions and open questions](../cg-contributions/open-questions.md)).
+ATAG defines authors by the tool, WCAG 3 by responsibility for the result, so "content author" is the narrower role. The group's user types are not synonyms: creator and maintainer split ATAG authors by creation and modification, while consumer is the end user of the result. The [27 November 2026 meeting](https://w3c-cg.github.io/atag/minutes/minutes_Nov27_2026) settled that the roles are not mutually exclusive and that content creator and tool creator are different roles, and floated tool creator, tool user, and content user as replacements. Mitchell Evan argued for replacing "author" with "content creator", because WCAG's use of "author" does not line up with ATAG's; the chair warned that "content creator" alone excludes people who use a tool to evaluate it or to build another tool.
 
 ## accessible
 
