@@ -12,9 +12,17 @@ Automated accessibility and web sustainability audits for AI-assisted authoring.
 
 Benchmarking accessibility in audits / testing / coding. References in [Benchmarking](benchmarking.md).
 
-### Agentic use cases
+### Cross-spec mapping
 
-Agentic creator or consumer use cases for the [Use Cases and Requirements](../../knowledge-base/atag-cg/ucr.md) draft, which has none. Six candidate scenarios, the requirements they imply, and the draft's structural constraints are in [Agentic use cases](agentic-use-cases.md).
+ATAG 2.0 to WCAG 3 and to ARRM tasks, as a chain of pre-existing mappings. Feasibility, per-edge status, and the WCAG 2 to WCAG 3 gap in [Cross-spec mapping](cross-spec-mapping.md).
+
+### Consumer agent readiness
+
+Consumer-side use cases for the [Use Cases and Requirements](../../knowledge-base/atag-cg/ucr.md) draft. The group discussion is [ATAG#51]. Important references:
+
+- [TAG User Agents group note](https://www.w3.org/TR/user-agents/)
+- [WebMCP](https://webmachinelearning.github.io/webmcp/)
+- [Schema.org Accessibility Properties for Discoverability Vocabulary 1.1](https://www.w3.org/2021/a11y-discov-vocab/latest/)
 
 ### Human agency and levels of author control
 
