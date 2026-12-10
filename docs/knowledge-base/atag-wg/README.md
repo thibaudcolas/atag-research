@@ -76,7 +76,7 @@ The charter names these groups for technical coordination:
 
 All specifications get [horizontal review](https://www.w3.org/guide/documentreview/#how-to-get-horizontal-review) for accessibility, internationalization, privacy, and security, with the [Technical Architecture Group](https://www.w3.org/groups/other/tag/).
 
-Outside W3C, W3C and [Accessibility Standards Canada](https://accessible.canada.ca/) will jointly develop authoring tool accessibility guidelines, per the [ASC–W3C Memorandum of Understanding](https://www.w3.org/2026/10/proposed-asc-w3c-mou.html). The group will also liaise with stakeholder organizations: [ARSO](https://www.arso-oran.org), [CDPF](https://www.cdpf.org.cn), the [European Commission](https://ec.europa.eu/), [ETSI](https://www.etsi.org/), [JIS](https://www.jisc.go.jp/), [NIA](https://eng.nia.or.kr), and the [U.S. Access Board](https://www.access-board.gov/).
+Outside W3C, W3C and [Accessibility Standards Canada](https://accessible.canada.ca/) will jointly develop authoring tool accessibility guidelines, per the [ASC–W3C Memorandum of Understanding](https://www.w3.org/2026/10/proposed-asc-w3c-mou.html). The group will also liaise with stakeholder organizations: [ARSO](https://www.arso-oran.org), CDPF, the [European Commission](https://ec.europa.eu/), [ETSI](https://www.etsi.org/), [JIS](https://www.jisc.go.jp/), [NIA](https://eng.nia.or.kr), and the [U.S. Access Board](https://www.access-board.gov/).
 
 ## Success criteria
 
