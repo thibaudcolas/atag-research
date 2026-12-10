@@ -3,7 +3,7 @@ name: upstream-sync
 description: Refresh the local mirrors of the upstream w3c-cg/atag, w3c/wcag3, mgifford/We4Authors, and w3c/wai-arrm repositories, issues, pull requests, discussions, and wikis under local/upstream, then bring this workspace's docs and research notes up to date with what changed. Use when research depends on current upstream ATAG, WCAG 3, We4Authors, or ARRM content, or before quoting minutes, spec text, or discussion outcomes.
 license: MIT
 metadata:
-  version: "1.5.0"
+  version: "1.6.0"
 ---
 
 # Upstream sync
@@ -33,7 +33,16 @@ ARRM's default branch is `draft`, the work-in-progress draft the ARRM Community 
 
 ## Refresh
 
-Run from the workspace root:
+Run from the workspace root. First bring this workspace's own checkout up to date, so the sync writes into the pages `origin/main` has:
+
+```sh
+git fetch origin
+git merge --ff-only origin/main   # stops instead of merging when local main diverged
+```
+
+Update only `main` this way, and keep it a fast-forward: this repository sets `pull.ff = only`, and `--ff-only` states the same guarantee for the explicit merge. It refuses when local `main` has commits of its own, an uncommitted edit to a file the update would change, or work you have not committed yet. Report the refusal instead of forcing a merge, pull, or rebase. Leave other branches and the git-ignored mirrors alone.
+
+Then sync the mirrors:
 
 ```sh
 just sync-upstream                 # fetch and update every mirror
